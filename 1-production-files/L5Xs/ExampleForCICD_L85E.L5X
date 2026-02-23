@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="36.01" TargetName="ExampleWithCICD_L85E" TargetType="Controller" ContainsContext="false" ExportDate="Mon Feb 23 02:34:54 2026" ExportOptions="NoRawData L5KData DecoratedData ForceProtectedEncoding AllProjDocTrans">
-<Controller Use="Target" Name="ExampleWithCICD_L85E" ProcessorType="1756-L85E" MajorRev="36" MinorRev="11" MajorFaultProgram="PXX_FaultHandler" ProjectCreationDate="Mon Feb 23 02:31:00 2026" LastModifiedDate="Mon Feb 23 02:32:45 2026" SFCExecutionControl="CurrentActive" SFCRestartPosition="MostRecent" SFCLastScan="DontScan"
+<RSLogix5000Content SchemaRevision="1.0" SoftwareRevision="36.01" TargetName="ExampleWithCICD_L85E" TargetType="Controller" ContainsContext="false" ExportDate="Mon Feb 23 04:16:43 2026" ExportOptions="NoRawData L5KData DecoratedData ForceProtectedEncoding AllProjDocTrans">
+<Controller Use="Target" Name="ExampleWithCICD_L85E" ProcessorType="1756-L85E" MajorRev="36" MinorRev="11" MajorFaultProgram="PXX_FaultHandler" ProjectCreationDate="Mon Feb 23 04:14:24 2026" LastModifiedDate="Mon Feb 23 04:15:01 2026" SFCExecutionControl="CurrentActive" SFCRestartPosition="MostRecent" SFCLastScan="DontScan"
  CommPath="EmulateEthernet\127.0.0.1" ProjectSN="16#0000_0000" MatchProjectToController="false" CanUseRPIFromProducer="false" InhibitAutomaticFirmwareUpdate="0" PassThroughConfiguration="EnabledWithAppend" DownloadProjectDocumentationAndExtendedProperties="true" DownloadProjectCustomProperties="true" ReportMinorOverflow="false" AutoDiagsEnabled="true" WebServerEnabled="false"
 >
 <RedundancyInfo Enabled="false" KeepTestEditsOnSwitchOver="false"/>
@@ -284,6 +284,14 @@
 <DataValue DataType="DINT" Radix="Decimal" Value="0"/>
 </Data>
 </Tag>
+<Tag Name="m2" TagType="Base" DataType="DINT" Radix="Decimal" Constant="false" ExternalAccess="Read/Write" OpcUaAccess="None">
+<Data Format="L5K">
+<![CDATA[0]]>
+</Data>
+<Data Format="Decorated">
+<DataValue DataType="DINT" Radix="Decimal" Value="0"/>
+</Data>
+</Tag>
 </Tags>
 <Routines>
 <Routine Name="R00_Main" Type="RLL">
@@ -309,6 +317,11 @@ OR Boolean Logic Example]]>
 <Rung Number="2" Type="N">
 <Text>
 <![CDATA[MOVE(88,m1);]]>
+</Text>
+</Rung>
+<Rung Number="3" Type="N">
+<Text>
+<![CDATA[MOVE(88,m2);]]>
 </Text>
 </Rung>
 </RLLContent>
